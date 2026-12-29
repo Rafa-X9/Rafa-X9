@@ -1,8 +1,6 @@
 # Hi, I'm Rafael
 
-```text
-Student • Backend Developer in Progress • Professional Overthinker
-```
+![Banner for my profile. On top, it says: "Rafael Floriano AKA RafaX9", and on bottom: "Student - C#, .NET, ASP.NET Core"](rafabanner.png)
 
 ## About Me
 
