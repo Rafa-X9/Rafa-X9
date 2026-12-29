@@ -1,58 +1,21 @@
-# Rafael
+# Hi, I'm Rafael
 
 ```text
-Student • Backend Developer in Progress • Chess Player • Professional Overthinker
+Student • Backend Developer in Progress • Professional Overthinker
 ```
 
 ## About Me
 
-I'm a Brazilian high-school student at IFRO (Instituto Federal de Rondônia), currently finishing the Technical Course in Foods integrated with High School.
+I'm a Brazilian high-school student at IFRO (Instituto Federal de Rondônia), and I enjoy backend software development, mainly with **C#** and **.NET**. I enjoy building applications, exploring architechtures, and understanding how things work.
 
-My main direction is software development. I'm particularly interested in backend development, **.NET**, databases, and software architecture.
-
-My current goal is to pursue Computer Science and eventually work as a backend developer.
-
-I don't talk a lot. The voices in my head do.
-
----
+My current goal is to enroll in a Computer Science university and get more development knowledge and experience.
 
 ## Current Tech Stack
 
-### Languages
-
-* **C#**: my main language
-* SQL
-* HTML/CSS: with Razor, just enough to make the backend visible
-
-### .NET
-
-* ASP.NET Core
-* ASP.NET Core Web API
+* C# and .NET
+* ASP.NET Core - Web APIs
 * Entity Framework Core
-* Testing with xUnit and Moq
-* Logging with Serilog
-
-### Databases
-
-* SQL Server
-* SQLite
-* EF Core
-
----
-
-## Currently Learning
-
-My current path looks roughly like:
-
-C# -> SQL -> Git -> ASP.NET Core -> Web APIs -> JWT / Authentication -> More complex architectures -> ????
-
-The ???? is 500 tabs opened on various things.
-
-I'm interested in understanding why software is built in a certain way rather than just memorizing things. When learning about a new design pattern, the first question I usually make is "Why would I use this?".
-
-I also have strong opinions about some things. Most notably: **WHY IN THE WORLD WOULD I USE REPOSITORIES WITH EF CORE?????????**
-
----
+* HTML, CSS, Typescript - enough to make the backend visible
 
 ## Projects
 
@@ -60,20 +23,14 @@ I also have strong opinions about some things. Most notably: **WHY IN THE WORLD 
 
 An ASP.NET Core + Discord.Net rugby simulation game.
 
-It is a Discord bot and allows users to create teams, championships, games, tactics, coaches, etc.
+It is a Discord bot that allows users to create teams, championships, games, tactics, coaches, etc.
 
 Some of the things I've worked on with this project are:
 
 * ASP.NET Core
 * Discord.Net slash commands
-* SQLite
 * Background scheduling
 * Game simulation
-* Round-robin championships
-
-The main feature of this project's architechture is the separation of simulating the game from telling Discord about the simulation.
-
----
 
 ### [SensoryAnalysis](https://github.com/Rafa-X9/SensoryAnalysis)
 
@@ -83,38 +40,21 @@ It implements sensory testing workflows such as:
 
 * Triangle tests
 * Duo-trio tests
-* Sample generation
-* Judges/participants
+* Registering judges' answers
 * Results
-* PDF generation
+* PDF generation for samples
 
 The project uses SQL Server and follows a layered structure with concepts such as services, entities, and strategies.
 
 This project was made to help my group to do an actual sensory analysis for IFRO.
 
----
-
 ### [DailyGrandPrix](https://github.com/Rafa-X9/DailyGrandPrix)
 
 A small F1-inspired console game.
 
----
-
-## Chess
-
-I like chess, quite a lot.
-
-I'm a Queen's Gambit player with white and Pirc Defense with black.
-
-Started playing in 2020 with a mobile "2 players games" app with a friend, and quite liked it since then. I peaked at 1530 rating on chess.com.
-
----
-
 ## Faith
 
-> In the beginning God created the heavens and the earth. (Genesis 1.1)
-
-> God saw all that he had made, and it was very good. (Genesis 1.31)
+> In the beginning God created the heavens and the earth. God saw all that he had made, and it was very good. (Genesis 1.1,31)
 
 > And the Lord God commanded the man, "You are free to eat from any tree in the garden; but you must not eat from the tree of the knowledge of good and evil, for when you eat from it you will certainly die." (Genesis 2.16-17)
 
@@ -136,27 +76,7 @@ Started playing in 2020 with a mobile "2 players games" app with a friend, and q
 
 > For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God— not by works, so that no one can boast. For we are God’s handiwork, created in Christ Jesus to do good works, which God prepared in advance for us to do. (Ephesians 2.8-10)
 
-> So I say, walk by the Spirit, and you will not gratify the desires of the flesh. (Galatians 5.16)
-
-> But the fruit of the Spirit is love, joy, peace, forbearance, kindness, goodness, faithfulness, gentleness and self-control. Against such things there is no law. Those who belong to Christ Jesus have crucified the flesh with its passions and desires. (Galatians 5.22-24)
-
 > And I heard a loud voice from the throne saying, "Look! God’s dwelling place is now among the people, and he will dwell with them. They will be his people, and God himself will be with them and be their God. He will wipe every tear from their eyes. There will be no more death or mourning or crying or pain, for the old order of things has passed away." (Revelation 21.3-4)
-
-> He who testifies to these things says, "Yes, I am coming soon." Amen. Come, Lord Jesus. (Revelation 22.20)
-
----
-
-## Where I'm Going
-
-My plans are:
-
-* Finish high school
-* Improve my C# and ASP.NET skills
-* Build more complete backend projects
-* Improve testing
-* Get practical development experience (do more complext projects, *maybe* get an internship )
-* Study Computer Science
-* Work as a software engineer
 
 ## The End
 
